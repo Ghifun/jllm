@@ -1,42 +1,40 @@
 {
-  "version": 1,
-  "updated_at": "2026-12-24T03:00:00+08:00",
+  "schema_version": 1,
+  "version": 2,
+  "updated_at": "2026-12-24T05:30:00+08:00",
   "servers": [
     {
-      "server_id": 36,
-      "client_show_id": 36,
-      "name": "基拉祈的愿望",
-      "tcp_addr": "192.168.1.10:20030",
-      "group": 1,
-      "state_a": 1,
-      "state_b": 5,
-      "tip": "",
-      "tip_time": 0,
-      "open_svr_time": 0
+      "ServerId": 36,
+      "ClientShowId": 36,
+      "OpenSvrTime": 0,
+      "TCPAddr": "192.168.1.10:20030",
+      "SvrState": [1, 5],
+      "Group": 1,
+      "SvrName": "基拉祈的愿望",
+      "Tip": "",
+      "TipTime": 0
     },
     {
-      "server_id": 37,
-      "client_show_id": 37,
-      "name": "自建二区",
-      "tcp_addr": "192.168.1.10:20030",
-      "group": 1,
-      "state_a": 1,
-      "state_b": 5,
-      "tip": "",
-      "tip_time": 0,
-      "open_svr_time": 0
+      "ServerId": 37,
+      "ClientShowId": 37,
+      "OpenSvrTime": 0,
+      "TCPAddr": "192.168.1.10:20030",
+      "SvrState": [1, 5],
+      "Group": 1,
+      "SvrName": "自建二区",
+      "Tip": "",
+      "TipTime": 0
     },
     {
-      "server_id": 38,
-      "client_show_id": 38,
-      "name": "自建三区",
-      "tcp_addr": "192.168.1.10:20030",
-      "group": 1,
-      "state_a": 1,
-      "state_b": 5,
-      "tip": "",
-      "tip_time": 0,
-      "open_svr_time": 0
+      "ServerId": 38,
+      "ClientShowId": 38,
+      "OpenSvrTime": 0,
+      "TCPAddr": "192.168.1.10:20030",
+      "SvrState": [1, 5],
+      "Group": 1,
+      "SvrName": "自建三区",
+      "Tip": "",
+      "TipTime": 0
     }
   ]
 }

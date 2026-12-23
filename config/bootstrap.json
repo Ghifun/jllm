@@ -1,14 +1,22 @@
 {
   "schema_version": 1,
-  "config_version": 1,
-  "updated_at": "2026-12-24T05:30:00+08:00",
+  "config_version": 2,
+  "updated_at": "2026-12-24T07:20:00+08:00",
   "runtime": {
     "channel": "youlongnew",
     "sdk": "none"
   },
+  "official_update": {
+    "cdn": "http://ylpmdl.yx1276.com/ylpm2026/",
+    "web": "",
+    "web1": "",
+    "web2": "",
+    "web3": ""
+  },
   "account": {
     "login_url": "http://192.168.1.10:80/private/login",
-    "register_url": "http://192.168.1.10:80/private/register"
+    "register_url": "http://192.168.1.10:80/private/register",
+    "announcement_url": "http://192.168.1.10:80/loginsvr"
   },
   "server_list": {
     "urls": [
@@ -17,19 +25,22 @@
     ]
   },
   "hot_update": {
-    "enabled": false,
+    "enabled": true,
     "version_urls": [
+      "http://192.168.1.10:80/hotupdate/version.json",
       "https://raw.githubusercontent.com/Ghifun/jllm/main/hotupdate/version.json",
       "https://raw.githubusercontent.com/BillGhifun/jjlm/main/hotupdate/version.json"
     ],
     "manifest_urls": [
+      "http://192.168.1.10:80/hotupdate/manifest.json",
       "https://raw.githubusercontent.com/Ghifun/jllm/main/hotupdate/manifest.json",
       "https://raw.githubusercontent.com/BillGhifun/jjlm/main/hotupdate/manifest.json"
     ],
     "download_base_urls": [
+      "http://192.168.1.10:80/hotupdate/files/",
       "https://raw.githubusercontent.com/Ghifun/jllm/main/hotupdate/files/",
       "https://raw.githubusercontent.com/BillGhifun/jjlm/main/hotupdate/files/"
     ],
-    "target_dir": "hotupdate"
+    "target_dir": "private/overlay"
   }
 }

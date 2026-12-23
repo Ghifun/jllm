@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "config_version": 1,
+  "updated_at": "2026-12-24T04:40:00+08:00",
+  "runtime": {
+    "channel": "youlongnew",
+    "sdk": "none"
+  },
+  "account": {
+    "login_url": "http://192.168.1.10:80/private/login",
+    "register_url": "http://192.168.1.10:80/private/register"
+  },
+  "server_list": {
+    "urls": [
+      "https://raw.githubusercontent.com/Ghifun/jllm/main/serverlist/servers.json"
+    ]
+  },
+  "hot_update": {
+    "enabled": true,
+    "version_urls": [
+      "https://raw.githubusercontent.com/Ghifun/jllm/main/hotupdate/version.json"
+    ],
+    "manifest_urls": [
+      "https://raw.githubusercontent.com/Ghifun/jllm/main/hotupdate/manifest.json"
+    ],
+    "download_base_urls": [
+      "http://192.168.1.10:80/ylpm2026/",
+      "https://github.com/Ghifun/jllm/releases/download/hotupdate-v1/"
+    ],
+    "target_dir": "hotupdate"
+  }
+}

@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "hot_update_version": "1.0.12",
+  "hot_update_version": "1.0.13",
   "files": [
     {
       "path": "1755618695.ab",
-      "size": 4465054,
-      "crc32": 2273089357,
-      "sha256": "5d6f6e969c6e7057081e083ad199bf5eb2a8ec1781046cc4443e89669ee6b850"
+      "size": 4465069,
+      "crc32": 3734750114,
+      "sha256": "4b75b1c32eb0267090c71f49d8bee04d856df8040a03a5e566a59b37d2b7fc04"
     },
     {
       "path": "2202238598.ab",

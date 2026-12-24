@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "config_version": 2,
-  "updated_at": "2026-12-24T07:20:00+08:00",
+  "config_version": 3,
+  "updated_at": "2026-12-24T09:44:42+08:00",
   "runtime": {
     "channel": "youlongnew",
     "sdk": "none"
   },
   "official_update": {
     "cdn": "http://ylpmdl.yx1276.com/ylpm2026/",
-    "web": "",
+    "web": "https://ylpmc2.yx1276.com/loginsvr/update",
     "web1": "",
     "web2": "",
     "web3": ""

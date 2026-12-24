@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "hot_update_version": "1.0.3",
+  "hot_update_version": "1.0.4",
   "files": [
     {
       "path": "1755618695.ab",
@@ -10,9 +10,9 @@
     },
     {
       "path": "2202238598.ab",
-      "size": 300565,
-      "crc32": 3827386273,
-      "sha256": "c802d62cf339fe783960d4a810acb991013130f82f7c69cc2c64e1051c0e9983"
+      "size": 300606,
+      "crc32": 1989043335,
+      "sha256": "e24e743d867140e1e2e674d97a5c829fad6b02ea16c19a4ea834e809d49c9d09"
     }
   ]
 }

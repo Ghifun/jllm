@@ -7,7 +7,7 @@
       "ServerId": 36,
       "ClientShowId": 36,
       "OpenSvrTime": 0,
-      "TCPAddr": "192.168.1.10:20030",
+      "TCPAddr": "[2408:8207:2580:54e0:8000:1a8b:946e:4cd6]:20030",
       "SvrState": [1, 5],
       "Group": 1,
       "SvrName": "基拉祈的愿望",
@@ -21,7 +21,7 @@
       "TCPAddr": "192.168.1.10:20030",
       "SvrState": [1, 5],
       "Group": 1,
-      "SvrName": "自建二区",
+      "SvrName": "测试区",
       "Tip": "",
       "TipTime": 0
     },
@@ -32,7 +32,7 @@
       "TCPAddr": "192.168.1.10:20030",
       "SvrState": [1, 5],
       "Group": 1,
-      "SvrName": "自建三区",
+      "SvrName": "避难所",
       "Tip": "",
       "TipTime": 0
     }

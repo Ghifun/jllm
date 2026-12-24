@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "config_version": 3,
-  "updated_at": "2026-12-24T09:44:42+08:00",
+  "config_version": 4,
+  "updated_at": "2026-12-24T12:37:20+08:00",
   "runtime": {
     "channel": "youlongnew",
     "sdk": "none"
@@ -14,9 +14,9 @@
     "web3": ""
   },
   "account": {
-    "login_url": "http://192.168.1.10:80/private/login",
-    "register_url": "http://192.168.1.10:80/private/register",
-    "announcement_url": "http://192.168.1.10:80/loginsvr"
+    "login_url": "http://123.120.222.149:18080/private/login",
+    "register_url": "http://123.120.222.149:18080/private/register",
+    "announcement_url": "http://123.120.222.149:18080/loginsvr"
   },
   "server_list": {
     "urls": [
@@ -27,17 +27,14 @@
   "hot_update": {
     "enabled": true,
     "version_urls": [
-      "http://192.168.1.10:80/hotupdate/version.json",
       "https://raw.githubusercontent.com/Ghifun/jllm/main/hotupdate/version.json",
       "https://raw.githubusercontent.com/BillGhifun/jjlm/main/hotupdate/version.json"
     ],
     "manifest_urls": [
-      "http://192.168.1.10:80/hotupdate/manifest.json",
       "https://raw.githubusercontent.com/Ghifun/jllm/main/hotupdate/manifest.json",
       "https://raw.githubusercontent.com/BillGhifun/jjlm/main/hotupdate/manifest.json"
     ],
     "download_base_urls": [
-      "http://192.168.1.10:80/hotupdate/files/",
       "https://raw.githubusercontent.com/Ghifun/jllm/main/hotupdate/files/",
       "https://raw.githubusercontent.com/BillGhifun/jjlm/main/hotupdate/files/"
     ],

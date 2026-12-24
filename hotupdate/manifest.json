@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "hot_update_version": "1.0.0",
+  "hot_update_version": "1.0.1",
   "files": [
     {
       "path": "1755618695.ab",
-      "size": 4733641,
-      "crc32": 1260140327,
-      "sha256": "6733cc70801f71181ea425c21cb32cd70b4d5d58430cd3b2180c184273d966b2"
+      "size": 4465305,
+      "crc32": 1839153028,
+      "sha256": "6e1cc12c7d0af57257fa37893eff814cbd0a13bee96910acf1e68a86e4227865"
     },
     {
       "path": "2202238598.ab",
-      "size": 320163,
-      "crc32": 2230550366,
-      "sha256": "0aad5d60ccb832d5da516c0eabdaef72f6f6e227a531522476c7786eaac24f34"
+      "size": 300742,
+      "crc32": 3312102183,
+      "sha256": "16dc66a762bee8ed2af46b9213430141befd7ebb1d9c27db7c6bd3c21af47c3f"
     }
   ]
 }
